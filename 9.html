@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration form validation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body class="min-h-screen flex justify-center items-center bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900">
+
+<!-- REGISTRATION CARD -->
+<div id="card" class="bg-slate-900 p-8 rounded-xl w-96 space-y-4 shadow-2xl text-white">
+
+  <h2 class="text-2xl font-bold text-center">Registration Form</h2>
+
+  <!-- Email -->
+  <div>
+    <input id="email" type="email" placeholder="Email"
+      class="w-full border border-slate-600 bg-slate-800 p-2 rounded text-white"
+      onfocus="showMsg('emailMsg','Use @ and valid domain')"
+      oninput="validateForm()">
+    <p id="emailMsg" class="text-sm text-slate-300"></p>
+  </div>
+
+  <!-- Phone -->
+  <div>
+    <input id="phone" type="tel" maxlength="10"
+      placeholder="Phone Number"
+      class="w-full border border-slate-600 bg-slate-800 p-2 rounded text-white"
+      onfocus="showMsg('phoneMsg','Only 10 digit numbers allowed')"
+      oninput="onlyNumbers(this); validateForm()">
+    <p id="phoneMsg" class="text-sm text-slate-300"></p>
+  </div>
+
+  <!-- Password -->
+  <div class="relative">
+    <input id="password" type="password"
+      placeholder="Password"
+      class="w-full border border-slate-600 bg-slate-800 p-2 rounded pr-10 text-white"
+      onfocus="showMsg('passMsg','Minimum 8 characters required')"
+      oninput="checkPasswordMatch(); validateForm()">
+    <i class="fa-solid fa-eye absolute right-3 top-3 cursor-pointer"
+       onclick="togglePassword('password', this)"></i>
+    <p id="passMsg" class="text-sm text-slate-300"></p>
+  </div>
+
+  <!-- Confirm Password -->
+  <div class="relative">
+    <input id="confirmPassword" type="password"
+      placeholder="Confirm Password"
+      class="w-full border border-slate-600 bg-slate-800 p-2 rounded pr-10 text-white"
+      onfocus="showMsg('confirmMsg','Passwords must match')"
+      oninput="checkPasswordMatch(); validateForm()">
+    <i class="fa-solid fa-eye absolute right-3 top-3 cursor-pointer"
+       onclick="togglePassword('confirmPassword', this)"></i>
+    <p id="confirmMsg" class="text-sm"></p>
+  </div>
+
+  <!-- Captcha -->
+  <div class="flex items-center gap-3">
+    <span id="captchaText"
+      class="bg-slate-700 px-4 py-2 rounded font-bold tracking-widest"></span>
+    <button type="button" onclick="generateCaptcha()">↻</button>
+  </div>
+
+  <input id="captchaInput" type="text"
+    placeholder="Enter Captcha"
+    class="w-full border border-slate-600 bg-slate-800 p-2 rounded text-white"
+    oninput="validateForm()">
+
+  <!-- Submit -->
+  <button id="submitBtn" disabled onclick="handleRegister(event)"
+    class="w-full bg-gray-500 text-white py-2 rounded cursor-not-allowed">
+    Register
+  </button>
+
+</div>
+
+<!-- THANK YOU MESSAGE -->
+<div id="thankYou"
+  class="hidden bg-slate-900 p-10 rounded-xl shadow-2xl text-white text-center w-96">
+  <i class="fa-solid fa-circle-check text-green-400 text-4xl mb-4"></i>
+  <h2 class="text-2xl font-bold mb-2">Thank You!</h2>
+  <p class="text-slate-300">Thank you for your registration.</p>
+</div>
+
+<script src="9.js">
+</script>
+
+</body>
+</html>

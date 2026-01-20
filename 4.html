@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body
+  class="min-h-screen flex justify-center items-center bg-cover bg-center bg-no-repeat"
+  style="background-image: url('4.bg.png');
+"><div class="w-72 flex flex-col items-center gap-4">
+  <!-- calculator box -->
+  <div class="w-72 bg-slate-800 p-4 rounded-xl shadow-lg">
+
+    <input
+      type="text"
+      id="display"
+      class="w-full h-14 text-right text-2xl px-3 mb-4 rounded bg-black text-white"
+      disabled
+    />
+
+    <!-- Buttons -->
+    <div class="grid grid-cols-4 gap-3">
+
+      <button onclick="clearDisplay()"
+        class="h-[50px] rounded-[10px] bg-red-500 text-white text-[18px] hover:bg-red-600 transition col-span-2">
+        AC
+      </button>
+
+      <button onclick="appendValue('/')"
+        class="h-[50px] rounded-[10px] bg-orange-400 text-white text-[18px] hover:bg-orange-500 transition">
+        ÷
+      </button>
+
+      <button onclick="appendValue('*')"
+        class="h-[50px] rounded-[10px] bg-orange-400 text-white text-[18px] hover:bg-orange-500 transition">
+        ×
+      </button>
+
+      <!-- Normal buttons -->
+      <button onclick="appendValue('7')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">7</button>
+      <button onclick="appendValue('8')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">8</button>
+      <button onclick="appendValue('9')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">9</button>
+
+      <button onclick="appendValue('-')" class="h-[50px] rounded-[10px] bg-orange-400 text-white text-[18px] hover:bg-orange-500 transition">-</button>
+
+      <button onclick="appendValue('4')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">4</button>
+      <button onclick="appendValue('5')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">5</button>
+      <button onclick="appendValue('6')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">6</button>
+
+      <button onclick="appendValue('+')" class="h-[50px] rounded-[10px] bg-orange-500 text-white text-[18px] hover:bg-orange-600 transition">+</button>
+
+      <button onclick="appendValue('1')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">1</button>
+      <button onclick="appendValue('2')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">2</button>
+      <button onclick="appendValue('3')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">3</button>
+
+      <button  type="button" onclick="calculate()"
+        class="h-[50px] rounded-[10px] bg-green-500 text-white text-[18px] hover:bg-green-600 transition row-span-2">
+        =
+      </button>
+
+      <button onclick="appendValue('0')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition col-span-2">0</button>
+      <button onclick="appendValue('.')" class="h-[50px] rounded-[10px] bg-slate-700 text-white text-[18px] hover:bg-slate-600 transition">.</button>
+    </div>
+    </div><h1 class="bg-[#38506A] mt-0 px-4 py-4 text-white text-2xl font-semibold tracking-wide">
+    Use Calculator to do the fast Calculation
+    </h1>
+  </div><script src="4.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Image Slider</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex justify-center items-center bg-slate-900">
+<div class=" w-[900px] h-[500px] px-16 py-16  bg-[#213a56] overflow-hidden rounded-xl shadow-lg flex flex-col items-center justify-center" >
+  <!-- SLIDER CONTAINER -->
+  <div class="relative w-[600px] h-[300px] overflow-hidden rounded-xl shadow-lg">
+
+    <!-- IMAGES -->
+    <img src=" 5.image1.png" class="slide w-full h-full object-cover absolute">
+    <img src=" 5.image2.png" class="slide w-full h-full object-cover absolute hidden">
+    <img src=" 5.image3.png" class="slide w-full h-full object-cover absolute hidden">
+    <img src=" 5.image4.png" class="slide w-full h-full object-cover absolute hidden">
+    <img src=" 5.image5.png" class="slide w-full h-full object-cover absolute hidden">
+    <img src=" 5.image6.png" class="slide w-full h-full object-cover absolute hidden">
+    <img src=" 5.image7.png" class="slide w-full h-full object-cover absolute hidden">
+    <img src=" 5.image8.png" class="slide w-full h-full object-cover absolute hidden">
+    <!-- PREV BUTTON -->
+    <button onclick="prevSlide()"
+      class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 text-white px-3 py-1 rounded">
+      ❮
+    </button>
+
+    <!-- NEXT BUTTON -->
+    <button onclick="nextSlide()"
+      class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 text-white px-3 py-1 rounded">
+      ❯
+    </button>
+</div>
+<!-- DOTS -->
+<div class="flex justify-center gap-2 mt-4">
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+  <span class="dot w-3 h-3 rounded-full bg-gray-400 cursor-pointer"></span>
+</div>
+</div>
+
+  <script src="5.js"></script>
+</body>
+</html>

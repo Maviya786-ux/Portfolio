@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital clock</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+  tailwind.config = {
+    darkMode:'class',
+    theme: {
+      extend: {
+        fontFamily: {
+          arial: ['Arial', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script><link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body id="page" class=" min-h-screen flex flex-col justify-center items-center bg-[#38506A] font-arial">
+  <div class="relative  w-[500px] h-[400px] bg-white px-14 py-8 bg-white dark:bg-slate-900 dark:text-white rounded-xl text-center shadow-xl"><button id="darkToggle"
+        class=" absolute top-3 right-3  px-4 py-2 rounded bg-slate-800 text-white text-sm">
+        🌙 Dark
+      </button>
+<div class="text-lg mt-2 text-black dark:text-white" id="date">loading....</div>
+<div class="text-4xl font-bold" id="time">00:00:00</div>
+<!---Smooth rotating clock icon-->
+<div id="clockIcon" class="fa-solid fa-clock text-7xl mb-4"></div>
+ <!-- ANALOG CLOCK -->
+    <div class="relative w-32 h-32 mx-auto border-4 border-slate-800 dark:border-white rounded-full">
+
+      <div id="hour"
+        class="absolute w-1 h-8 bg-slate-800 dark:bg-white top-8 left-1/2 -translate-x-1/2 origin-bottom"></div>
+
+      <div id="minute"
+        class="absolute w-1 h-12 bg-slate-800 dark:bg-white top-4 left-1/2 -translate-x-1/2 origin-bottom"></div>
+
+      <div id="second"
+        class="absolute w-[2px] h-14 bg-red-500 top-2 left-1/2 -translate-x-1/2 origin-bottom"></div>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="flex justify-between items-center mt-6"> 
+    </div>
+  </div><p class="mt-4 text-xs text-white">
+  © <span id="year"></span> | Clock App by <span class="font-semibold">Maviya</span>
+</p>
+
+<script src="3.js"></script>    
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Todo List</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="min-h-screen flex justify-center items-center bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900">
+
+<div class="bg-slate-900 w-96 p-6 rounded-xl shadow-2xl text-white">
+
+  <h2 class="text-2xl font-bold text-center mb-4">Todo List</h2>
+
+  <!-- Input -->
+  <div class="flex gap-2 mb-4">
+    <input id="todoInput" type="text" placeholder="Add new task"
+      class="flex-1 p-2 rounded bg-slate-800 border border-slate-600 text-white">
+    <button onclick="addTodo()"
+      class="bg-blue-600 px-4 rounded hover:bg-blue-700">
+      Add
+    </button>
+  </div>
+
+  <!-- Todo List -->
+  <ul id="todoList" class="space-y-2"></ul>
+
+  <!-- Delete Completed -->
+  <button onclick="deleteCompleted()"
+    class="mt-4 w-full bg-red-600 py-2 rounded hover:bg-red-700">
+    Delete Completed Tasks
+  </button>
+
+</div>
+
+<script src="10.js">
+
+</script>
+
+</body>
+</html>
